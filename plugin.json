@@ -1,0 +1,12 @@
+{
+  "name": "token-tracker",
+  "displayName": "Token Tracker",
+  "version": "1.0.0",
+  "description": "Отслеживает расход токенов Antigravity за день, неделю и месяц (input, cache read, output) с графиками, разбивкой по моделям и чатам, а также настройкой лимитов.",
+  "logo": "assets/logo.svg",
+  "suggestedPrompts": [
+    "Покажи расход токенов за сегодня, неделю и месяц",
+    "Открой дашборд Token Tracker",
+    "Какие модели и чаты потратили больше всего токенов за неделю?"
+  ]
+}
